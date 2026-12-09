@@ -1,0 +1,10 @@
+# Obsidian transient workspace/cache state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
